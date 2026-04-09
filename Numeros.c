@@ -22,6 +22,6 @@ int main() {
     else if (promedio > 14) {
         printf("Aprobado\n");
     }
-
+// hola mundo
     return 0;
 }
