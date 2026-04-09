@@ -14,10 +14,13 @@ int main() {
     printf("El promedio es: %f\n", promedio);
 
     if (promedio < 11) {
-        printf("Reprobado (muy bajo)\n");
+        printf("Reprobado \n");
     }
     else if (promedio >= 11 && promedio <= 13.99) {
-        printf("Supletorio \n");
+        printf("supletorio \n");
+    }
+    else if (promedio > 14) {
+        printf("Aprobado\n");
     }
 
     return 0;
