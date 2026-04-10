@@ -22,6 +22,7 @@ int main() {
     else if (promedio > 14) {
         printf("Aprobado\n");
     }
+    printf("Calificado por el estudiante Richard Reinoso");
 // hola mundo
     return 0;
 }
